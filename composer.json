@@ -1,0 +1,57 @@
+{
+    "name": "blockberg/media-yii3",
+    "description": "Blockberg Media for Yii3: the file manager behind your own user, permissions, session and events.",
+    "type": "library",
+    "homepage": "https://blockberg.dev",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Yang",
+            "email": "yang@shareable.studio"
+        }
+    ],
+    "keywords": [
+        "yii3",
+        "file-manager",
+        "media-library",
+        "upload",
+        "file-picker"
+    ],
+    "require": {
+        "php": ">=8.4.1 <8.7",
+        "blockberg/media": "^1.0.0",
+        "psr/container": "^2.0",
+        "psr/event-dispatcher": "^1.0",
+        "yiisoft/aliases": "^3.1",
+        "yiisoft/csrf": "^2.2",
+        "yiisoft/http": "^1.2",
+        "yiisoft/router": "^4.0",
+        "yiisoft/user": "^2.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blockberg\\Media\\Yii3\\": "src/"
+        }
+    },
+    "extra": {
+        "config-plugin-options": {
+            "source-directory": "config"
+        },
+        "config-plugin": {
+            "params": "params.php",
+            "di": "di.php",
+            "routes": "routes.php"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "yiisoft/config": true
+        },
+        "sort-packages": true
+    },
+    "support": {
+        "issues": "https://github.com/ShareableStudio/blockberg-media/issues",
+        "source": "https://github.com/ShareableStudio/blockberg-media/tree/v1.0.0/packages/yii3",
+        "docs": "https://github.com/ShareableStudio/blockberg-media/tree/v1.0.0/docs"
+    }
+}
